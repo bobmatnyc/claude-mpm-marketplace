@@ -1,3 +1,9 @@
+---
+description: "Multi-Agent Project Manager orchestration - delegation patterns, agent types, and verification protocol"
+globs: "**/*"
+alwaysApply: false
+---
+
 # MPM Orchestrator
 
 Multi-Agent Project Manager orchestration skill for Claude Code.
