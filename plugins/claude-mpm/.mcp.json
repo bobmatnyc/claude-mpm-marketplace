@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mpm-messaging": {
+      "command": "python3",
+      "args": ["-m", "claude_mpm.mcp.messaging_server"],
+      "description": "MPM cross-project messaging - send, read, and manage messages between Claude instances across projects",
+      "env": {}
+    }
+  }
+}

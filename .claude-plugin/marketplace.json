@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-mpm-marketplace",
+  "description": "Claude MPM (Multi-Agent Project Manager) plugin marketplace - Agent orchestration, delegation, and monitoring for Claude Code",
+  "owner": {
+    "name": "Bob Matsuoka",
+    "email": "bobmatnyc@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "claude-mpm",
+      "description": "Multi-Agent Project Manager - Orchestrate Claude with specialized agents for research, engineering, QA, ops, and more",
+      "author": {
+        "name": "Bob Matsuoka",
+        "email": "bobmatnyc@users.noreply.github.com"
+      },
+      "source": "./plugins/claude-mpm",
+      "category": "productivity",
+      "homepage": "https://github.com/bobmatnyc/claude-mpm"
+    }
+  ]
+}
