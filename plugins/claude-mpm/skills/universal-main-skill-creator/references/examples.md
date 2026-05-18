@@ -4,7 +4,7 @@
 
 This reference provides real-world examples of well-crafted skills demonstrating various patterns and approaches.
 
-## Example 1: mcp-builder (Progressive Disclosure)
+## Example 1: protocol-builder (Progressive Disclosure)
 
 ### Overview
 
@@ -17,7 +17,7 @@ This reference provides real-world examples of well-crafted skills demonstrating
 ### Structure
 
 ```
-mcp-builder/
+protocol-builder/
 ├── SKILL.md (160 lines)
 └── references/
     ├── design_principles.md - Agent-centric design philosophy
@@ -33,7 +33,7 @@ mcp-builder/
 **Frontmatter:**
 ```yaml
 ---
-name: mcp-builder
+name: protocol-builder
 description: Create high-quality MCP servers that enable LLMs to effectively interact with external services. Use when building MCP integrations for APIs or services in Python (FastMCP) or Node/TypeScript (MCP SDK).
 progressive_disclosure:
   entry_point:

@@ -57,7 +57,7 @@ Skills using progressive disclosure operate on three levels:
 **Example:**
 ```yaml
 ---
-name: mcp-builder
+name: protocol-builder
 description: Create high-quality MCP servers that enable LLMs to effectively interact with external services. Use when building MCP integrations for APIs or services in Python (FastMCP) or Node/TypeScript (MCP SDK).
 progressive_disclosure:
   entry_point:
@@ -265,7 +265,7 @@ In entry point, create clear navigation:
 
 ## Real-World Examples
 
-### Example 1: mcp-builder (209 → 160 lines)
+### Example 1: protocol-builder (209 → 160 lines)
 
 **Before:** Monolithic 209-line SKILL.md
 

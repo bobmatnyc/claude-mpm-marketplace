@@ -1,6 +1,6 @@
 ---
-name: mcp
-description: MCP (Model Context Protocol) - Build AI-native servers with tools, resources, and prompts. TypeScript/Python SDKs for Claude Desktop integration.
+name: protocol-server-builder
+description: Build MCP (Model Context Protocol) servers - expose tools, resources, and prompts to LLMs. TypeScript/Python SDKs for Claude Desktop integration. NOTE: Do NOT invoke for the built-in /mcp Claude Code command — that lists configured MCP servers and is unrelated to building MCP server code.
 version: 1.0.0
 category: toolchain
 author: Claude MPM Team
@@ -8,7 +8,7 @@ license: MIT
 progressive_disclosure:
   entry_point:
     summary: "Build MCP servers: expose tools (functions), resources (data), prompts (templates). TypeScript/Python SDKs. Claude Desktop native integration."
-    when_to_use: "Creating AI integrations, exposing APIs to LLMs, building Claude Desktop extensions, server-side AI tooling, custom data connectors"
+    when_to_use: "Creating AI integrations, exposing APIs to LLMs, building Claude Desktop extensions, server-side AI tooling, custom data connectors. Do NOT invoke for the built-in /mcp command."
     quick_start: "1. npx @modelcontextprotocol/create-server@latest my-server 2. Define tools/resources 3. Add to Claude Desktop config 4. Restart Claude"
 context_limit: 700
 tags:
